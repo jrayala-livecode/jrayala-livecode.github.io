@@ -32,6 +32,10 @@ p {
 }
 
 header p {
+  margin-bottom: 1rem;
+}
+
+header p:last-child {
   margin-bottom: 2.5rem;
 }
 
